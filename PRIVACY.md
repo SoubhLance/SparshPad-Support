@@ -1,6 +1,6 @@
 # Privacy
 
-Last changed: 28 December 2026, for version 1.4.0.
+Last changed: 29 December 2026, for version 1.4.1.
 
 **In short:** SparshPad works offline. It has no account, no ads and no tracking, and it sends nothing to me
 or to anyone else.
@@ -10,6 +10,9 @@ or to anyone else.
 SparshPad has to notice Right Ctrl, so Windows tells it about every key press. It only checks for Right
 Ctrl, Esc and whether another key is pressed together with Right Ctrl. Keys are never stored, logged or
 sent. What you type stays between you and your apps.
+
+While the Practice page is open and in front, its window also notices Left Ctrl, only to tell you to use the
+other one.
 
 It also holds back mouse movement and clicks while the pad is in use, so that the cursor stands still. They
 are not stored.
@@ -40,7 +43,8 @@ Otherwise it is in the folder `%APPDATA%\SparshPad`:
 - **Your settings:** sizes, switches, chosen apps and links, and the list of games. Older copies are kept next
   to them.
 - **A usage count:** how many times you used a slide, a tap or a shape, as one number. With it are the day
-  counting began and until when the support note is hidden. It does not say what you used or when.
+  counting began and until when the support note is hidden. It does not say what you used or when. The same file
+  keeps how often you were asked about starting with Windows, and whether you answered.
 
 If you turn on **Start with Windows**, the Store version asks Windows to start it when you sign in. The other
 version adds one entry with its own location to the list of programs that Windows starts for you. Turning it

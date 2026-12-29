@@ -39,7 +39,7 @@ practise the shapes.
 | **Network** | None. It works offline. |
 | **In games** | Completely off while a game from your list is in front. |
 
-Measured with version 1.4.0 on a laptop with an Intel Core i7-13700HX. Other PCs give other numbers.
+Measured with version 1.4.1 on a laptop with an Intel Core i7-13700HX. Other PCs give other numbers.
 
 ## What you need
 
