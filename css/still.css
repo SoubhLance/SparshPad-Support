@@ -1,0 +1,3 @@
+/* Used only when scripts are off: show the comet as a picture */
+.spot,.land{background-image:url(../media/comet.webp)}
+.ring{display:block}

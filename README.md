@@ -17,11 +17,12 @@ The picture shows all parts together. In use, you only see what you are doing.
 ## How to use it
 
 1. **Hold Right Ctrl.** The touchpad becomes a control pad while you hold it. Or tap Right Ctrl twice to
-   lock it, and press Esc to unlock.
+   lock it, and press Esc to unlock. You can choose another key in Settings, and a tap instead of holding.
 2. **Slide on the left edge** for brightness, and **on the right edge** for volume.
 3. **Tap the top strip** to open an app.
 4. **Slide on the bottom strip** to move through a video.
 5. **Draw a shape** in the middle, like a C, an O or a rectangle, to open an app.
+6. **Tap the middle twice with two fingers** to open the SparshPad window, or an app you choose.
 
 Click the SparshPad icon next to the clock to choose your apps, change the size of each area or
 practise the shapes.
@@ -34,12 +35,12 @@ practise the shapes.
 
 | | |
 |---|---|
-| **Memory** | Under 50 MB while it waits next to the clock. Task Manager shows about 30 MB. |
+| **Memory** | Under 50 MB while it waits next to the clock. Task Manager shows about 26 MB. |
 | **Processor** | About 0% while it waits, and between 1 and 2% during a slide. |
 | **Network** | None. It works offline. |
 | **In games** | Completely off while a game from your list is in front. |
 
-Measured with version 1.4.1 on a laptop with an Intel Core i7-13700HX. Other PCs give other numbers.
+Measured with version 1.5.1 on a laptop with an Intel Core i7-13700HX. Other PCs give other numbers.
 
 ## What you need
 
