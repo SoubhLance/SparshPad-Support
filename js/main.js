@@ -73,10 +73,13 @@ addEventListener('resize', size); size();
 if (!still.matches) { c.clearRect(0, 0, 9999, 9999); raf = requestAnimationFrame(intro); }
 
 /* ---------- the comet: 3D when possible, a still picture when not ---------- */
-const picture = () => { comet = null; root.classList.add('still'); };
+const picture = () => { comet = null; root.classList.remove('fly'); root.classList.add('still'); };
 const webgl = () => { try { const g = document.createElement('canvas').getContext('webgl2', { failIfMajorPerformanceCaveat: true }); g?.getExtension('WEBGL_lose_context')?.loseContext(); return !!g; } catch { return false; } };
 const js = document.currentScript.src;
 if (still.matches || !webgl()) picture();
-else import(new URL('comet.js', js)).then(m => m.createComet({ canvas: $('space'), spot: $('spot'), pad: $('pad'), text: $('copy'), sections: [...document.querySelectorAll('main>section')], art: $('art'), land: $('land'), onLost: picture })).then(x => { comet = x; root.classList.add('live'); }, e => { console.warn('3D comet not available:', e); picture(); });
+else {
+  root.classList.add('fly'); // room for the scroll flight, decided before the first picture is painted
+  import(new URL('comet.js', js)).then(m => m.createComet({ canvas: $('space'), spot: $('spot'), pad: $('pad'), text: $('copy'), sections: [...document.querySelectorAll('main>section')], how: $('how'), art: $('art'), phone: $('phone'), land: $('land'), onLost: picture })).then(x => { comet = $('space').comet = x; root.classList.add('live'); }, e => { console.warn('3D comet not available:', e); picture(); });
+}
 still.addEventListener('change', () => location.reload());
 })();
